@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="assets/screenshots/HomeScreen.jpg"
+  <img src="assets/icons/android/mipmap-xxxhdpi/ic_launcher.png"
        alt="BMI Plus app"
-       width="480" height="900">
+       width="125" height="125">
 </p>
 
 # BMI Plus — Advanced UI BMI Calculator
